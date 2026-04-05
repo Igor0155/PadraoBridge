@@ -1,0 +1,9 @@
+bridge\RiscoPaciente.class
+bridge\Internacao.class
+bridge\RiscoMedio.class
+bridge\RiscoBaixo.class
+bridge\RiscoAlto.class
+bridge\ConsultaEspecialista.class
+bridge\Procedimento.class
+bridge\RiscoCritico.class
+bridge\Triagem.class
